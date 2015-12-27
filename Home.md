@@ -1,5 +1,5 @@
 
-Sy does 3 things:
+Sy does this:
 
 - [Configurable lists](#configurable-lists)
 - [Powerful menu](#powerful-menu)
