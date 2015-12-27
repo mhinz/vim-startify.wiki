@@ -11,27 +11,27 @@ If you start Vim without giving any filenames or piping text to it, Startify
 will show a pretty start screen that shows a configurable list of files or
 directories:
 
-- *Custom header*: How about some ASCII art action?
+- **Custom header**: How about some ASCII art action?
   Perhaps even dynamically generated?
   * _Default:_ `<empty>`
 
-- *Recently used files from directory*: List recently modified files
+- **Recently used files from directory**: List recently modified files
   from the current directory recursively. The list can also be filtered.
   * _Default:_ `<enabled>`
 
-- *Recently used files*: List recently used files. The
+- **Recently used files**: List recently used files. The
   list can also be filtered.
   * _Default:_ `<enabled>`
 
-- *Sessions*: List all your sessions from a certain
+- **Sessions**: List all your sessions from a certain
   directory.
   * _Default:_ `~/.vim/session`
 
-- *Bookmarks*: Define bookmarks, thus entries for files that will always be
+- **Bookmarks**: Define bookmarks, thus entries for files that will always be
   listed.
   * _Default:_ `<empty>`
 
-- *Custom footer*: Same as the custom header.. but at the
+- **Custom footer**: Same as the custom header.. but at the
   bottom.
   * _Default:_ `<empty>`
 
