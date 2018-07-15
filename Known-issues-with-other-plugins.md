@@ -3,7 +3,7 @@ _If you find that Startify doesn't work very well with another plugin, create an
 goyo
 ====
 
-If you followed `:h startify-faq-17` to create a new Startify buffer for each new tab, you might run issues when creating a new tab with goyo enabled. Add this condition instead:
+If you followed `:h startify-faq-17` to create a new Startify buffer for each new tab, you might run into issues when creating a new tab with goyo enabled. Add this condition instead:
 
 ```vim
 autocmd BufEnter *
