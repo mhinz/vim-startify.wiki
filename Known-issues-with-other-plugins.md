@@ -1,1 +1,1 @@
-.
+_If you find that Startify doesn't work very well with another plugin, create an issue for it. We'll work out a solution and add it here. Everyone is free to edit this site._
