@@ -1,5 +1,3 @@
-# Example configurations
-
 _If you came up with any cool configuration worth sharing, add it here. Don't forget to add a link at the top as well._
 
 - [Show modified and untracked git files](#show-modified-and-untracked-git-files)
