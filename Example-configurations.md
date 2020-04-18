@@ -1,4 +1,4 @@
-# vim-startify: example configurations
+# Example configurations
 
 - [Show modified and untracked git files](#show-modified-and-untracked-git-files)
 
