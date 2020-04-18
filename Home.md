@@ -1,4 +1,4 @@
 # vim-startify
 
-- [Example configurations](#example-configurations)
-- [Known issues with other plugins](#known-issues-with-other-plugins)
+- [Example configurations](Example-configurations)
+- [Known issues with other plugins](Known-issues-with-other-plugins)
