@@ -1,7 +1,8 @@
 _If you came up with any cool configuration worth sharing, add it here. Don't forget to add a link at the top as well._
 
 - [Show modified and untracked git files](#show-modified-and-untracked-git-files)
-- [Display NERDTree bookmarks](#display-nerdtree-bookmarks)
+- [Use NERDTree bookmarks](#use-nerdtree-bookmarks)
+- [Display NERDTree bookmarks as a separate list](#display-nerdtree-bookmarks-as-a-separate-list)
 
 ### Show modified and untracked git files
 
@@ -35,7 +36,15 @@ See `:h g:startify_lists` for more information.
 
 ---
 
-### Display NERDTree bookmarks
+### Use NERDTree bookmarks
+
+```vim
+let g:startify_bookmarks = systemlist("cut -sd' ' -f 2 ~/.NERDTreeBookmarks")
+```
+
+---
+
+### Display NERDTree bookmarks as a separate list
 
 ```vim
 " Read ~/.NERDTreeBookmarks file and takes its second column
