@@ -39,7 +39,7 @@ See `:h g:startify_lists` for more information.
 ### Use NERDTree bookmarks
 
 ```vim
-let g:startify_bookmarks = systemlist("cut -sd' ' -f 2 ~/.NERDTreeBookmarks")
+let g:startify_bookmarks = systemlist("cut -sd' ' -f 2- ~/.NERDTreeBookmarks")
 ```
 
 ---
@@ -49,7 +49,7 @@ let g:startify_bookmarks = systemlist("cut -sd' ' -f 2 ~/.NERDTreeBookmarks")
 ```vim
 " Read ~/.NERDTreeBookmarks file and takes its second column
 function! s:nerdtreeBookmarks()
-    let bookmarks = systemlist("cut -d' ' -f 2 ~/.NERDTreeBookmarks")
+    let bookmarks = systemlist("cut -d' ' -f 2- ~/.NERDTreeBookmarks")
     let bookmarks = bookmarks[0:-2] " Slices an empty last line
     return map(bookmarks, "{'line': v:val, 'path': v:val}")
 endfunction
