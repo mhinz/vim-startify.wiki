@@ -3,6 +3,7 @@ _If you came up with any cool configuration worth sharing, add it here. Don't fo
 - [Show modified and untracked git files](#show-modified-and-untracked-git-files)
 - [Use NERDTree bookmarks](#use-nerdtree-bookmarks)
 - [Display NERDTree bookmarks as a separate list](#display-nerdtree-bookmarks-as-a-separate-list)
+- [Auto-save a session named from Git branch](#auto-save-a-session-named-from-git-branch)
 
 ### Show modified and untracked git files
 
