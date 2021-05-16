@@ -1,1 +1,1 @@
-Why is this page editable by anyone? ಠ_ಠ 
+Why is this page editable by anyone? ಠ_ಠ :(
