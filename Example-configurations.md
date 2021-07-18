@@ -4,7 +4,7 @@ _If you came up with any cool configuration worth sharing, add it here. Don't fo
 - [Use NERDTree bookmarks](#use-nerdtree-bookmarks)
 - [Display NERDTree bookmarks as a separate list](#display-nerdtree-bookmarks-as-a-separate-list)
 - [Auto-save a session named from Git branch](#auto-save-a-session-named-from-git-branch)
-
+- [Create a custom header using figlet](#create-a-custom-header-using-figlet)
 ### Show modified and untracked git files
 
 ```vim
@@ -75,3 +75,13 @@ endfunction
 
 autocmd VimLeavePre * silent execute 'SSave! ' . GetUniqueSessionName()
 ```
+
+### Create a custom header using figlet
+This will generate a ascii art header using Figlet rather then having to create it by hand.
+
+```vim
+ let g:startify_custom_header =
+       \ startify#pad(split(system('figlet -w 100 VIM2020'), \n))
+```
+
+
