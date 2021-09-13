@@ -63,6 +63,8 @@ let g:startify_lists = [
 ### Auto-load and auto-save a session named from Git branch
 This will save a unique session with the Git branch name, overwriting the session if the branch already exists. If not in a Git project, the session will be saved as "no-project".
 
+This requires [vim-gitbranch](http://github.com/itchyny/vim-gitbranch).
+
 ```vim
 
 function! GetUniqueSessionName()
