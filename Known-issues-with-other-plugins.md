@@ -1,5 +1,16 @@
 _If you find that Startify doesn't work very well with another plugin, create an issue for it. We'll work out a solution and add it here. Everyone is free to edit this site._
 
+context.vim
+=============
+
+[context.vim](http://github.com/wellle/context.vim) tinkers with the active buffers to show contextual information in the nested program code you are editing, which can mess up the saved Session file. You can call the disable feature of the plugin automatically at the moment the session file is to be saved by setting:
+
+```vim
+let g:startify_session_before_save = [
+      \ "ContextDisable"
+      \ ]
+```
+
 goyo
 ====
 
