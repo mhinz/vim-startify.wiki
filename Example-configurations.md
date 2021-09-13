@@ -3,7 +3,7 @@ _If you came up with any cool configuration worth sharing, add it here. Don't fo
 - [Show modified and untracked git files](#show-modified-and-untracked-git-files)
 - [Use NERDTree bookmarks](#use-nerdtree-bookmarks)
 - [Display NERDTree bookmarks as a separate list](#display-nerdtree-bookmarks-as-a-separate-list)
-- [Auto-save a session named from Git branch](#auto-save-a-session-named-from-git-branch)
+- [Auto-load and auto-save a session named from Git branch](#auto-load-and-auto-save-a-session-named-from-git-branch)
 - [Create a custom header using figlet](#create-a-custom-header-using-figlet)
 ### Show modified and untracked git files
 
@@ -73,11 +73,12 @@ function! GetUniqueSessionName()
   return substitute(path . branch, '/', '-', 'g')
 endfunction
 
-autocmd VimLeavePre * silent execute 'SSave! ' . GetUniqueSessionName()
+autocmd User        StartifyReady silent execute 'SLoad '  . GetUniqueSessionName()
+autocmd VimLeavePre *             silent execute 'SSave! ' . GetUniqueSessionName()
 ```
 
 ### Create a custom header using figlet
-This will generate a ascii art header using Figlet rather then having to create it by hand.
+This will generate an ASCII art header using Figlet rather then having to create it by hand.
 
 ```vim
  let g:startify_custom_header =
