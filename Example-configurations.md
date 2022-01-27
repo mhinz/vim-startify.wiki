@@ -84,7 +84,7 @@ This will generate an ASCII art header using Figlet rather then having to create
 
 ```vim
  let g:startify_custom_header =
-       \ startify#pad(split(system('figlet -w 100 VIM2020'), \n))
+       \ startify#pad(split(system('figlet -w 100 VIM2020'), '\n'))
 ```
 
 
