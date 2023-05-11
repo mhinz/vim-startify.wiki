@@ -5,6 +5,8 @@ _If you came up with any cool configuration worth sharing, add it here. Don't fo
 - [Display NERDTree bookmarks as a separate list](#display-nerdtree-bookmarks-as-a-separate-list)
 - [Auto-load and auto-save a session named from Git branch](#auto-load-and-auto-save-a-session-named-from-git-branch)
 - [Create a custom header using figlet](#create-a-custom-header-using-figlet)
+- [Read custom header from a file](#read-custom-header-from-a-file)
+
 ### Show modified and untracked git files
 
 ```vim
@@ -87,4 +89,12 @@ This will generate an ASCII art header using Figlet rather then having to create
        \ startify#pad(split(system('figlet -w 100 VIM2020'), '\n'))
 ```
 
+### Read custom header from a file
+It is possible to have startify read a custom header from a file instead of generating it on startup.
+For example we can save the output of `figlet -f Roman Vim | boxes -d parchment` to a file called vim-ascii.txt and simply read from it.
+Remember to provide the correct path to your custom header file.
 
+``` 
+let g:startify_custom_header =
+             \ startify#pad(readfile('/path/to/vim-ascii.txt'))
+```
