@@ -6,6 +6,7 @@ _If you came up with any cool configuration worth sharing, add it here. Don't fo
 - [Auto-load and auto-save a session named from Git branch](#auto-load-and-auto-save-a-session-named-from-git-branch)
 - [Create a custom header using figlet](#create-a-custom-header-using-figlet)
 - [Read custom header from a file](#read-custom-header-from-a-file)
+- [Show random quote _and_ cow](#show-random-quote-and-cow)
 
 ### Show modified and untracked git files
 
@@ -94,7 +95,19 @@ It is possible to have startify read a custom header from a file instead of gene
 For example we can save the output of `figlet -f Roman Vim | boxes -d parchment` to a file called vim-ascii.txt and simply read from it.
 Remember to provide the correct path to your custom header file.
 
-``` 
+```vim
 let g:startify_custom_header =
              \ startify#pad(readfile('/path/to/vim-ascii.txt'))
+```
+
+### Show random quote _and_ cow
+
+Show a random quote _and_ random cow centered and with a wider speech balloon (adapted to also work 
+with the current version of the new [cowsay-apj project](https://github.com/cowsay-org/cowsay/)):
+
+```vim
+    let s:header_cmd = 
+      \ 'fortune | cowsay -W 80 -f $(cowsay -l | sed "/[A-Z].*$/d" | shuf -n 1)'
+    let g:startify_custom_header =
+      \ startify#center(split(system(s:header_cmd), '\n'))
 ```
