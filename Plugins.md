@@ -1,0 +1,2 @@
+- [vim-startify-renderer-nerdfont](https://github.com/csch0/vim-startify-renderer-nerdfont): add file type icons
+- [git2.nvim](https://github.com/Freed-Wu/git2.nvim): add git modified/untraced files
